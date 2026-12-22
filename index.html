@@ -4,14 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>HelixNet Future Labs | Computational biology</title>
-<meta name="description" content="Independent research on verification of computational biology workflows. Explore synthetic paired single-nucleus benchmarks and reproducible numerical checks.">
+<meta name="description" content="HelixNet Future Labs develops deterministic benchmarks for single-cell and multi-omics pipelines. Paired Nuclei is the first public verification module.">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="styles.css">
 <link rel="canonical" href="https://hxnetfuture.com/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="HelixNet Future Labs">
 <meta property="og:title" content="HelixNet Future Labs | Computational biology">
-<meta property="og:description" content="Reproducible tests for single-nucleus analysis. Inspect paired changes in synthetic data and compare sparse estimates with a dense reference.">
+<meta property="og:description" content="Verifiable computation for biology at scale. Explore the first public verification module for donor-paired analysis of kidney epithelial cells.">
 <meta property="og:url" content="https://hxnetfuture.com/">
 <meta property="og:image" content="https://hxnetfuture.com/assets/og-image.png">
 <meta property="og:image:width" content="1200">
@@ -19,7 +19,7 @@
 <meta property="og:image:alt" content="HelixNet Future Labs and detection rates for twelve synthetic donor pairs">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="HelixNet Future Labs">
-<meta name="twitter:description" content="Reproducible tests for single-nucleus analysis. Explore Paired Nuclei.">
+<meta name="twitter:description" content="Deterministic verification for single-cell and multi-omics pipelines. Explore Paired Nuclei, our first public module.">
 <meta name="twitter:image" content="https://hxnetfuture.com/assets/og-image.png">
 <meta name="twitter:image:alt" content="HelixNet Future Labs and twelve synthetic donor pairs">
 </head>
@@ -27,9 +27,9 @@
 <header><a class="identity" href="#home"><img alt="" src="favicon.svg" width="36" height="36">HelixNet Future Labs</a><nav aria-label="Primary"><a href="#work">Research</a><a href="#benchmark">Benchmark</a><a href="#challenges">Challenges</a><a href="#contact">Contact</a></nav></header>
 <main id="home">
 <section class="hero">
-<div><div class="label">Computational biology</div>
-<h1>HelixNet<br>Future Labs</h1>
-<p class="lead">We build small, reproducible tests that reveal when a change in analysis code alters a biological comparison.</p>
+<div><div class="label">Computational biology · Automated verification</div>
+<h1>Verifiable computation for biology at scale.</h1>
+<p class="lead">Streaming, memory optimization and cross-version refactoring can introduce numerical drift or silently exclude donors from single-cell and multi-omics analyses. Our lightweight, deterministic benchmarks automatically verify cohort membership and check estimates against independent references within strict numerical tolerances.</p>
 <div class="links"><a class="primary" href="#benchmark">Explore the benchmark ↓</a><a href="https://github.com/helixnet-future">GitHub ↗</a></div></div>
 <figure aria-labelledby="figure-title">
 <div class="controls"><span class="label" id="figure-title">Fig. 1 / Detection by donor</span><div class="options" aria-label="Simulated kidney segment"><button type="button" aria-pressed="true" id="pt">PT</button><button type="button" aria-pressed="false" id="tal">TAL</button></div></div>
@@ -40,33 +40,36 @@
 </section>
 <section class="focus" id="work"><div class="label">01 / Research focus</div>
 <div class="grid">
-<div><span class="num">01</span><h3>Cell identity</h3><p>Join count matrices to annotations by barcode. Account for missing cells, duplicate keys and libraries with no reads before estimating expression.</p></div>
-<div><span class="num">02</span><h3>Donor-level comparisons</h3><p>Compare epithelial states within the same donor. Track which pairs qualify after applying a minimum cell count to each side.</p></div>
-<div><span class="num">03</span><h3>Verifying code changes</h3><p>Check an optimized sparse analysis against a simple reference calculation. Locate the first change that shifts an estimate or drops a donor.</p></div>
+<div><span class="num">01</span><h3>Single-Cell &amp; <span>Multi-Omics Systems</span></h3><p>We model high-dimensional single-cell and single-nucleus data from clinical donor cohorts. We align barcodes across batches, quantify sparse expression and infer paired state changes while tracking how missing metadata and filtering rules affect eligibility.</p></div>
+<div><span class="num">02</span><h3>Deterministic <span>Verification Harnesses</span></h3><p>We pair structured synthetic fixtures with independent dense reference implementations. Automated regression tests check cohort selection and numerical agreement, while the benchmark runner measures absolute error, elapsed time and peak memory.</p></div>
+<div><span class="num">03</span><h3>Scalable &amp; <span class="term">Long-Horizon</span> <span>Engineering</span></h3><p>We study multi-file refactoring as prototype pipelines scale to cell atlases. A central question is whether out-of-core streaming can preserve donor eligibility and floating-point agreement as batch sizes and processing order change.</p></div>
 </div></section>
 <section class="benchmark" id="benchmark">
-<div><div class="label">02 / Open-source benchmark</div><h2>Paired Nuclei</h2>
-<p>A synthetic single-nucleus panel for two kidney segments, the proximal tubule (PT) and thick ascending limb (TAL). The runner checks paired estimates against an independent dense calculation and reports numerical error, time and memory in JSON.</p>
+<div><div class="label">02 / Benchmark release · Module 01</div><h2>Paired Nuclei</h2>
+<p>Paired Nuclei is the first public verification module extracted from our larger kidney single-nucleus transcriptomics pipeline. It compares epithelial states within donors in the proximal tubule (PT) and thick ascending limb (TAL). The runner reports numerical error, runtime and peak memory in JSON.</p>
 <div class="run">R · Matrix · data.table · Python · MIT</div>
-<div class="links"><a class="primary" href="https://github.com/helixnet-future/paired-nuclei">Code and methods ↗</a><a href="https://github.com/helixnet-future/paired-nuclei/actions">Test runs ↗</a></div></div>
-<div><dl class="stats"><div><dt>Synthetic donors</dt><dd>24</dd></div><div><dt>Simulated cells</dt><dd>2,844</dd></div><div><dt>Checked contrasts</dt><dd>8</dd></div><div><dt>Median wall time</dt><dd>0.814 s</dd></div><div><dt>Median peak RSS</dt><dd>267.45 MiB</dd></div><div><dt>Max. absolute error</dt><dd>1.78 × 10<sup>−15</sup></dd></div></dl><div class="run">SEED 117 / R 4.6.0 / macOS arm64<br>Three local runs with a 162,900-byte synthetic fixture. Memory covers the R worker, including the reference check. <a href="https://github.com/helixnet-future/paired-nuclei/blob/main/docs/baseline.json">Raw measurements ↗</a></div></div>
+<div class="links"><a class="primary" href="https://github.com/helixnet-future/paired-nuclei">Code and methods ↗</a><a href="https://github.com/helixnet-future/paired-nuclei/actions/workflows/ci.yml">Test runs ↗</a></div></div>
+<div><dl class="stats"><div><dt>Synthetic donors</dt><dd>24</dd></div><div><dt>Simulated cells</dt><dd>2,844</dd></div><div><dt>Checked contrasts</dt><dd>8</dd></div><div><dt>Median wall time</dt><dd>0.814 s</dd></div><div><dt>Median peak RSS</dt><dd>267.45 MiB</dd></div><div><dt>Max. absolute error</dt><dd>1.78 × 10<sup>−15</sup></dd></div></dl>
+<p class="fixture-note">The 2,844-cell reference fixture (0.814 s median locally) supports fast CI checks of streaming and memory optimizations against an independent dense oracle at an absolute tolerance of 10<sup>−10</sup>.</p>
+<div class="run">SEED 117 / R 4.6.0 / macOS arm64<br>Three local runs with a 162,900-byte synthetic fixture. Memory covers the R worker, including the reference check. <a href="https://github.com/helixnet-future/paired-nuclei/blob/main/docs/baseline.json">Raw measurements ↗</a></div></div>
 <div class="quick">
 <pre><code id="commands">git clone https://github.com/helixnet-future/paired-nuclei.git &amp;&amp; cd paired-nuclei
 Rscript --vanilla tests/run.R
 python3 benchmarks/run_benchmark.py</code></pre>
 <button class="copy" data-copy="commands" aria-live="polite">Copy commands</button>
-<div class="run">Requires R, Matrix, data.table and Python 3.9+ on Linux or macOS. <a href="https://github.com/helixnet-future/paired-nuclei#run-locally">Install dependencies ↗</a></div>
+<div class="run">Requires R, Matrix, data.table and Python 3.9+ on Linux or macOS. <a href="https://github.com/helixnet-future/paired-nuclei/blob/main/README.md#run-locally">Install dependencies ↗</a></div>
 </div>
 </section>
 <section class="challenges" id="challenges">
 <div class="label">03 / Open engineering challenges</div>
+<p class="challenge-intro">Each open task requires coordinated changes across R and Python files, with automated checks for donor eligibility, statistical decisions and numerical agreement after each refactor.</p>
 <article><h3>Batch boundaries</h3><p>A donor with twelve cells in each of two batches clears the twenty-cell threshold only after the batches are combined. Can a streaming implementation preserve every eligible pair?</p></article>
 <article><h3>Signed ranks</h3><p>Equal changes with opposite signs tie in absolute rank. Test how ties and zeros affect the choice of exact or approximate inference across R versions.</p></article>
-<article><h3>Memory at scale</h3><p>Reduce peak memory as the marker panel grows. Keep the full library depth for normalization and check all eight contrasts to an absolute tolerance of 10<sup>−10</sup> on the reference fixture.</p></article>
+<article><h3>Memory at scale</h3><p>Reduce peak memory as the marker panel grows. The goal is to stream sparse panels of 100,000 to 1 million cells from disk while retaining full library depth for normalization. Keep absolute error below 10<sup>−10</sup> for all eight contrasts on the reference fixture.</p></article>
 </section>
 <section id="contact" class="contact"><div class="label">04 / Research correspondence</div><h2><a href="mailto:research@hxnetfuture.com"><span id="mail">research@hxnetfuture.com</span> ↗</a></h2><p>For a reproducibility question, include the seed, software versions and a minimal synthetic example. Please keep patient data out of correspondence and public issues.</p><button class="copy" data-copy="mail" aria-live="polite">Copy email</button></section>
 </main>
-<footer><span>© 2026 HelixNet Future Labs · Independent research project</span><a href="https://github.com/helixnet-future/paired-nuclei/blob/main/LICENSE">Paired Nuclei · MIT</a><a href="https://github.com/helixnet-future">GitHub ↗</a></footer>
+<footer><span>© 2026 HelixNet Future Labs · Independent computational biology lab</span><a href="https://github.com/helixnet-future/paired-nuclei/blob/main/LICENSE">Paired Nuclei · MIT</a><a href="https://github.com/helixnet-future">GitHub ↗</a></footer>
 <script src="main.js"></script>
 </body>
 </html>
