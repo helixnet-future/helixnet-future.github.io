@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-label="HelixNet Future Labs. Detection rates for twelve synthetic donor pairs.">
+<rect width="1200" height="630" fill="#102738"/>
+<g transform="translate(60 45) scale(1.02)"><g fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path stroke="#456478" stroke-width="3" d="M24 22H72M29 34H67M29 62H67M24 74H72"/>
+<path stroke="#fff" stroke-width="7" d="M23 16C23 40 37 43 48 48S73 57 73 80"/>
+<path stroke="#47e5db" stroke-width="7" d="M73 16C73 40 59 43 48 48S23 57 23 80"/>
+</g>
+<circle cx="48" cy="48" r="5.6" fill="#fff" stroke="#102738" stroke-width="2"/>
+</g>
+<g font-family="Menlo, monospace" fill="#9ebdca" font-size="19">
+<text x="181" y="100" letter-spacing="2">COMPUTATIONAL BIOLOGY</text>
+<text x="1122" y="100" text-anchor="end">hxnetfuture.com</text>
+</g>
+<path stroke="#406070" d="M76 164H1124M76 484H1124"/>
+<g fill="#f7f8f6" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="105" font-weight="500" letter-spacing="-5">
+<text x="70" y="299">HelixNet</text><text x="70" y="411">Future Labs</text>
+</g>
+<g fill="none" stroke="#406070" stroke-dasharray="3 5"><path d="M710 197V451M813 197V451M916 197V451M1019 197V451M1122 197V451"/></g>
+<path stroke="#8bbbc6" stroke-width="2" d="M800 208H980"/><circle cx="800" cy="208" r="5.7" fill="#102738" stroke="white" stroke-width="2"/><circle cx="980" cy="208" r="6" fill="#47e5db"/>
+<path stroke="#8bbbc6" stroke-width="2" d="M890 229H939"/><circle cx="890" cy="229" r="5.7" fill="#102738" stroke="white" stroke-width="2"/><circle cx="939" cy="229" r="6" fill="#47e5db"/>
+<path stroke="#8bbbc6" stroke-width="2" d="M786 250H1056"/><circle cx="786" cy="250" r="5.7" fill="#102738" stroke="white" stroke-width="2"/><circle cx="1056" cy="250" r="6" fill="#47e5db"/>
+<path stroke="#8bbbc6" stroke-width="2" d="M819 271H934"/><circle cx="819" cy="271" r="5.7" fill="#102738" stroke="white" stroke-width="2"/><circle cx="934" cy="271" r="6" fill="#47e5db"/>
+<path stroke="#8bbbc6" stroke-width="2" d="M754 292H884"/><circle cx="754" cy="292" r="5.7" fill="#102738" stroke="white" stroke-width="2"/><circle cx="884" cy="292" r="6" fill="#47e5db"/>
+<path stroke="#8bbbc6" stroke-width="2" d="M830 313H1006"/><circle cx="830" cy="313" r="5.7" fill="#102738" stroke="white" stroke-width="2"/><circle cx="1006" cy="313" r="6" fill="#47e5db"/>
+<path stroke="#8bbbc6" stroke-width="2" d="M861 334H877"/><circle cx="861" cy="334" r="5.7" fill="#102738" stroke="white" stroke-width="2"/><circle cx="877" cy="334" r="6" fill="#47e5db"/>
+<path stroke="#8bbbc6" stroke-width="2" d="M795 355H941"/><circle cx="795" cy="355" r="5.7" fill="#102738" stroke="white" stroke-width="2"/><circle cx="941" cy="355" r="6" fill="#47e5db"/>
+<path stroke="#8bbbc6" stroke-width="2" d="M792 376H901"/><circle cx="792" cy="376" r="5.7" fill="#102738" stroke="white" stroke-width="2"/><circle cx="901" cy="376" r="6" fill="#47e5db"/>
+<path stroke="#8bbbc6" stroke-width="2" d="M797 397H949"/><circle cx="797" cy="397" r="5.7" fill="#102738" stroke="white" stroke-width="2"/><circle cx="949" cy="397" r="6" fill="#47e5db"/>
+<path stroke="#8bbbc6" stroke-width="2" d="M773 418H889"/><circle cx="773" cy="418" r="5.7" fill="#102738" stroke="white" stroke-width="2"/><circle cx="889" cy="418" r="6" fill="#47e5db"/>
+<path stroke="#8bbbc6" stroke-width="2" d="M865 439H1034"/><circle cx="865" cy="439" r="5.7" fill="#102738" stroke="white" stroke-width="2"/><circle cx="1034" cy="439" r="6" fill="#47e5db"/>
+<text x="76" y="554" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="28" fill="#e2eef1">Reproducible tests for single-nucleus analysis</text>
+<text x="1124" y="554" font-family="Menlo, monospace" font-size="19" fill="#55dfd0" text-anchor="end">PT / 12 SYNTHETIC PAIRS</text>
+</svg>

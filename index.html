@@ -5,21 +5,26 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>HelixNet Future Labs | Computational biology</title>
 <meta name="description" content="Independent research on verification of computational biology workflows. Explore synthetic paired single-nucleus benchmarks and reproducible numerical checks.">
-<link rel="icon" href="favicon.svg" type="image/svg+xml">
-<style>
-:root{color-scheme:light dark;--paper:#f7f8f6;--ink:#112b39;--muted:#4d6370;--line:#cdd7d8;--accent:#086d70;--panel:#102b3b;--aqua:#55dfd0;--mono:ui-monospace,SFMono-Regular,Consolas,monospace}
-*{box-sizing:border-box}body{margin:0;font:17px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;background:var(--paper);color:var(--ink)}a{color:inherit;text-underline-offset:.23em;text-decoration-thickness:1px}a:hover{color:var(--accent)}main,header,footer{width:min(1170px,89%);margin:auto}header,nav,.identity,footer,.controls,.legend,.links{display:flex;align-items:center;gap:22px}header,footer,.controls{justify-content:space-between}header{padding:24px 0;border-bottom:1px solid var(--line)}.identity{font-size:17px;font-weight:650;letter-spacing:-.035em;gap:11px;text-decoration:none}nav a,.links a,footer a{font-size:14px;font-weight:550;text-decoration:none}nav a:hover,.links a:hover,footer a:hover{text-decoration:underline}
-h1,h2,h3,p,figure{margin:0}h1,h2{font-weight:500;letter-spacing:-.063em;line-height:1.03;text-wrap:balance}h1{font-size:clamp(53px,6vw,89px);margin:24px 0 25px}h2{font-size:clamp(36px,4.5vw,61px)}h3{font-size:22px;font-weight:550;letter-spacing:-.04em;line-height:1.25}p{color:var(--muted);text-wrap:pretty}
-.label,.num,.legend,figcaption,.run{font:12px/1.5 var(--mono);letter-spacing:.025em}.label,.num{text-transform:uppercase;letter-spacing:.095em;color:var(--accent)}
-.hero,.benchmark{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:6%;padding:clamp(52px,7vw,108px) 0}.lead{font-size:clamp(18px,1.56vw,22px);line-height:1.48;max-width:37ch}.links{flex-wrap:wrap;margin-top:34px;column-gap:24px;row-gap:14px}.links a.primary{color:var(--paper);background:var(--ink);padding:12px 18px;border-radius:5px}.links a.primary:hover{background:var(--accent);text-decoration:none}
-figure{background:var(--panel);color:white;padding:25px 30px 21px;border-radius:10px;min-width:0}.controls{gap:8px;flex-wrap:wrap}figure .label{color:#aed1db;font-size:11px}.options{display:flex;border:1px solid #5b7581;border-radius:5px;padding:3px;gap:2px}button{font:13px var(--mono);border:none;background:transparent;color:#d3eaed;cursor:pointer;padding:5px 11px;border-radius:3px}button[aria-pressed=true]{background:#d4f7f2;color:#102738}button:focus-visible,a:focus-visible{outline:3px solid #e49249;outline-offset:4px}figure svg{width:100%;height:auto;display:block;margin:10px 0 4px}.legend{font-size:11px;gap:17px;color:#cfdee2;flex-wrap:wrap}.dot{display:inline-block;vertical-align:middle;margin-right:6px;width:9px;height:9px;border:1.6px solid #eef8fa;border-radius:50%}.dot.fill{border-color:var(--aqua);background:var(--aqua)}figcaption{margin:17px 0 0;padding:13px 0 0;border-top:1px solid #42606d;color:#d0dfe5;line-height:1.65}.delta{color:var(--aqua)}.focus,.benchmark,.contact,footer{border-top:1px solid var(--line)}.focus,.contact{padding:55px 0 68px}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:6%;margin-top:36px}.num{font-size:12px}h3{margin:10px 0 14px}.grid p{font-size:16px}.benchmark{align-items:start}.benchmark h2,.contact h2{margin:18px 0}.benchmark p{max-width:49ch}.stats{display:grid;grid-template-columns:1fr 1fr;margin:0;column-gap:7%}.stats div{padding:14px 0;border-top:1px solid var(--line)}dt{font-size:14px;color:var(--muted)}dd{margin:4px 0 0;font-weight:500;letter-spacing:-.05em;font-size:35px;font-variant-numeric:tabular-nums}.run{color:var(--muted);margin-top:12px}.contact h2 a{text-decoration:none;overflow-wrap:anywhere}.contact h2{font-size:clamp(25px,4.7vw,65px)}footer{padding:24px 0 36px;font-size:14px;color:var(--muted);flex-wrap:wrap}footer a{color:var(--ink)}
-@media(prefers-color-scheme:dark){:root{--paper:#091820;--ink:#e5f1f3;--muted:#aabfc6;--accent:#68e3d7;--line:#28404b;--panel:#133243}}
-@media(max-width:930px){.hero,.benchmark{gap:4%}figure{padding:19px}.grid{gap:4%}.links{column-gap:15px}nav{gap:15px}}
-@media(max-width:790px){.hero,.benchmark,.grid{grid-template-columns:1fr;gap:32px}h1{font-size:clamp(50px,11vw,74px)}.hero{padding:46px 0 50px}.grid{margin-top:24px}.grid p{max-width:58ch}nav a:first-child,nav a:nth-child(2){display:none}.lead{max-width:44ch}.focus,.contact{padding:42px 0}.links{margin-top:25px}.identity{font-size:16px}header{padding:17px 0;gap:10px}figure{padding:18px}.legend,figcaption{font-size:11px}.legend{gap:13px}.contact h2{font-size:clamp(22px,6vw,42px)}.controls .label{font-size:10px}button{padding:5px 8px}.stats{column-gap:10px}dd{font-size:29px}}@media(max-width:365px){header nav{display:none}.identity{font-size:15px}.links{gap:12px}.links a{font-size:13px}.links a.primary{padding:11px}}
-</style>
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="styles.css">
+<link rel="canonical" href="https://hxnetfuture.com/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="HelixNet Future Labs">
+<meta property="og:title" content="HelixNet Future Labs | Computational biology">
+<meta property="og:description" content="Reproducible tests for single-nucleus analysis. Inspect paired changes in synthetic data and compare sparse estimates with a dense reference.">
+<meta property="og:url" content="https://hxnetfuture.com/">
+<meta property="og:image" content="https://hxnetfuture.com/assets/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="HelixNet Future Labs and detection rates for twelve synthetic donor pairs">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="HelixNet Future Labs">
+<meta name="twitter:description" content="Reproducible tests for single-nucleus analysis. Explore Paired Nuclei.">
+<meta name="twitter:image" content="https://hxnetfuture.com/assets/og-image.png">
+<meta name="twitter:image:alt" content="HelixNet Future Labs and twelve synthetic donor pairs">
 </head>
 <body>
-<header><a class="identity" href="#home"><img alt="" src="favicon.svg" width="36" height="36">HelixNet Future Labs</a><nav aria-label="Primary"><a href="#work">Research</a><a href="#benchmark">Benchmark</a><a href="#contact">Contact</a></nav></header>
+<header><a class="identity" href="#home"><img alt="" src="favicon.svg" width="36" height="36">HelixNet Future Labs</a><nav aria-label="Primary"><a href="#work">Research</a><a href="#benchmark">Benchmark</a><a href="#challenges">Challenges</a><a href="#contact">Contact</a></nav></header>
 <main id="home">
 <section class="hero">
 <div><div class="label">Computational biology</div>
@@ -27,57 +32,41 @@ figure{background:var(--panel);color:white;padding:25px 30px 21px;border-radius:
 <p class="lead">We build small, reproducible tests that reveal when a change in analysis code alters a biological comparison.</p>
 <div class="links"><a class="primary" href="#benchmark">Explore the benchmark ↓</a><a href="https://github.com/helixnet-future">GitHub ↗</a></div></div>
 <figure aria-labelledby="figure-title">
-<div class="controls"><span class="label" id="figure-title">01 / Detection by donor</span><div class="options" aria-label="Simulated kidney segment"><button type="button" aria-pressed="true" id="pt">PT</button><button type="button" aria-pressed="false" id="tal">TAL</button></div></div>
+<div class="controls"><span class="label" id="figure-title">Fig. 1 / Detection by donor</span><div class="options" aria-label="Simulated kidney segment"><button type="button" aria-pressed="true" id="pt">PT</button><button type="button" aria-pressed="false" id="tal">TAL</button></div></div>
 <svg id="chart" viewBox="0 0 452 275" role="img" aria-label="Detection rates in twelve synthetic donors. Each line connects baseline to altered cells."></svg>
 <div class="legend"><span><i class="dot"></i>Baseline</span><span><i class="dot fill"></i>Altered</span><span>Arm A · 12 pairs</span></div>
 <figcaption aria-live="polite"><span id="delta" class="delta">G001 · PT · +33.45 pp</span><br>Median paired change in detection, in percentage points. Each row represents one synthetic donor.</figcaption>
 </figure>
 </section>
-<section class="focus" id="work"><div class="label">Research focus</div>
+<section class="focus" id="work"><div class="label">01 / Research focus</div>
 <div class="grid">
 <div><span class="num">01</span><h3>Cell identity</h3><p>Join count matrices to annotations by barcode. Account for missing cells, duplicate keys and libraries with no reads before estimating expression.</p></div>
 <div><span class="num">02</span><h3>Donor-level comparisons</h3><p>Compare epithelial states within the same donor. Track which pairs qualify after applying a minimum cell count to each side.</p></div>
 <div><span class="num">03</span><h3>Verifying code changes</h3><p>Check an optimized sparse analysis against a simple reference calculation. Locate the first change that shifts an estimate or drops a donor.</p></div>
 </div></section>
 <section class="benchmark" id="benchmark">
-<div><div class="label">Open-source benchmark</div><h2>Paired Nuclei</h2>
+<div><div class="label">02 / Open-source benchmark</div><h2>Paired Nuclei</h2>
 <p>A synthetic single-nucleus panel for two kidney segments, the proximal tubule (PT) and thick ascending limb (TAL). The runner checks paired estimates against an independent dense calculation and reports numerical error, time and memory in JSON.</p>
+<div class="run">R · Matrix · data.table · Python · MIT</div>
 <div class="links"><a class="primary" href="https://github.com/helixnet-future/paired-nuclei">Code and methods ↗</a><a href="https://github.com/helixnet-future/paired-nuclei/actions">Test runs ↗</a></div></div>
-<div><dl class="stats"><div><dt>Synthetic donors</dt><dd>24</dd></div><div><dt>Simulated cells</dt><dd>2,844</dd></div><div><dt>Checked contrasts</dt><dd>8</dd></div><div><dt>Max. absolute error</dt><dd>1.78 × 10<sup>−15</sup></dd></div></dl><div class="run">SEED 117 / R 4.6.0 / LOCAL RUN<br>Values describe a software test using simulated counts.</div></div>
+<div><dl class="stats"><div><dt>Synthetic donors</dt><dd>24</dd></div><div><dt>Simulated cells</dt><dd>2,844</dd></div><div><dt>Checked contrasts</dt><dd>8</dd></div><div><dt>Median wall time</dt><dd>0.814 s</dd></div><div><dt>Median peak RSS</dt><dd>267.45 MiB</dd></div><div><dt>Max. absolute error</dt><dd>1.78 × 10<sup>−15</sup></dd></div></dl><div class="run">SEED 117 / R 4.6.0 / macOS arm64<br>Three local runs with a 162,900-byte synthetic fixture. Memory covers the R worker, including the reference check. <a href="https://github.com/helixnet-future/paired-nuclei/blob/main/docs/baseline.json">Raw measurements ↗</a></div></div>
+<div class="quick">
+<pre><code id="commands">git clone https://github.com/helixnet-future/paired-nuclei.git &amp;&amp; cd paired-nuclei
+Rscript --vanilla tests/run.R
+python3 benchmarks/run_benchmark.py</code></pre>
+<button class="copy" data-copy="commands" aria-live="polite">Copy commands</button>
+<div class="run">Requires R, Matrix, data.table and Python 3.9+ on Linux or macOS. <a href="https://github.com/helixnet-future/paired-nuclei#run-locally">Install dependencies ↗</a></div>
+</div>
 </section>
-<section id="contact" class="contact"><div class="label">Research correspondence</div><h2><a href="mailto:research@hxnetfuture.com">research@hxnetfuture.com ↗</a></h2><p>For a reproducibility question, include the seed, software versions and a minimal synthetic example. Please keep patient data out of correspondence and public issues.</p></section>
+<section class="challenges" id="challenges">
+<div class="label">03 / Open engineering challenges</div>
+<article><h3>Batch boundaries</h3><p>A donor with twelve cells in each of two batches clears the twenty-cell threshold only after the batches are combined. Can a streaming implementation preserve every eligible pair?</p></article>
+<article><h3>Signed ranks</h3><p>Equal changes with opposite signs tie in absolute rank. Test how ties and zeros affect the choice of exact or approximate inference across R versions.</p></article>
+<article><h3>Memory at scale</h3><p>Reduce peak memory as the marker panel grows. Keep the full library depth for normalization and check all eight contrasts to an absolute tolerance of 10<sup>−10</sup> on the reference fixture.</p></article>
+</section>
+<section id="contact" class="contact"><div class="label">04 / Research correspondence</div><h2><a href="mailto:research@hxnetfuture.com"><span id="mail">research@hxnetfuture.com</span> ↗</a></h2><p>For a reproducibility question, include the seed, software versions and a minimal synthetic example. Please keep patient data out of correspondence and public issues.</p><button class="copy" data-copy="mail" aria-live="polite">Copy email</button></section>
 </main>
-<footer><span>HelixNet Future Labs · Independent research project</span><a href="https://github.com/helixnet-future">GitHub ↗</a></footer>
-<script>
-const data={pt:[[.21739,.65517],[.43750,.55556],[.18519,.83871],[.26471,.54286],[.10714,.42308],[.29167,.71875],[.36667,.40625],[.20690,.56000],[.20000,.46429],[.21212,.58065],[.15385,.43333],[.37500,.78571]],tal:[[.37931,.28000],[1,.5],[.72,.5],[.66667,.17241],[.6,.25],[.64516,.17647],[.32143,.18750],[.62963,.15152],[.92857,.61538],[.82609,.44737],[.48649,.26667],[.71429,.36]]};
-const chart=document.querySelector('#chart');
-function add(tag,obj,title){
- const el=document.createElementNS('http://www.w3.org/2000/svg',tag);
- for (const [k,v] of Object.entries(obj)) el.setAttribute(k,v);
- if(title) el.textContent=title;
- chart.appendChild(el);
-}
-function render(segment){
- chart.replaceChildren();
- const rows=data[segment];
- for (let i=0;i<=4;i++){
-  const x=30+98*i;
-  add('line',{x1:x,x2:x,y1:15,y2:244,stroke:'#3c5362','stroke-dasharray':'3 5'});
-  add('text',{x,y:267,fill:'#b9d1da','text-anchor':'middle','font-size':13,'font-family':'monospace'},25*i+'%');
- }
- rows.forEach(([a,b],i)=>{
-  const x=30+392*a,u=30+392*b,y=24+i*19;
-  add('line',{x1:x,x2:u,y1:y,y2:y,stroke:'#80bcc3','stroke-width':2});
-  add('circle',{cx:x,cy:y,r:5,stroke:'#eef8fa','stroke-width':1.9,fill:'#102b3b'});
-  add('circle',{cx:u,cy:y,r:5.4,fill:'#55dfd0'});
- });
- const diffs=rows.map(r=>r[1]-r[0]).sort((a,b)=>a-b);
- const med=50*(diffs[5]+diffs[6]);
- document.querySelector('#delta').textContent=(segment==='pt'?'G001 · PT':'G002 · TAL')+' · '+(med>0?'+':'')+med.toFixed(2)+' pp';
- for(const key of Object.keys(data))document.getElementById(key).setAttribute('aria-pressed',String(key===segment));
-}
-for (const key of Object.keys(data))document.getElementById(key).onclick=()=>render(key);
-render('pt');
-</script>
+<footer><span>© 2026 HelixNet Future Labs · Independent research project</span><a href="https://github.com/helixnet-future/paired-nuclei/blob/main/LICENSE">Paired Nuclei · MIT</a><a href="https://github.com/helixnet-future">GitHub ↗</a></footer>
+<script src="main.js"></script>
 </body>
 </html>
